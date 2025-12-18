@@ -1,0 +1,37 @@
+<div class="filter-box">
+</div>
+
+<div id="content" class="content-form">
+    <div class="cart-header">
+        <h1>Cart</h1>
+        <button class="btn btn-danger" onclick="clearCart()">Clear</button>
+    </div>
+
+    <div id="cart-item-list"></div>
+
+    <div class="mt-4">
+        <h3>Checkout</h3>
+
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="checkoutName" placeholder="Name">
+            <label for="checkoutName">Name</label>
+        </div>
+
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="checkoutPhone" placeholder="Phone Number">
+            <label for="checkoutPhone">Phone Number</label>
+        </div>
+
+        <div class="form-floating mb-3">
+            <select class="form-select" id="checkoutPayment">
+                <option value="cash">Cash</option>
+                <option value="card">Card</option>
+            </select>
+            <label for="checkoutPayment">Payment</label>
+        </div>
+
+        <button class="btn btn-success" onclick="cartService.checkout()">Place Order</button>
+
+        <div id="checkout-message" class="mt-3"></div>
+    </div>
+</div>
